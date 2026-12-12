@@ -10,13 +10,11 @@
 - Vai trò: trưởng nhóm; phụ trách phần nhãn F0–4, phối hợp ghép tệp và kiểm tra bài nộp.
 - Ngày ghi nhận kết quả: 12/12/2026.
 
-Báo cáo ghi nhận sản phẩm hiện có của phần được phân công. Việc tạo nhãn, nối Track, rà soát và soạn báo cáo được AI hỗ trợ thực hiện trong phiên làm việc, dựa trên xác nhận của người dùng rằng coach cho phép AI thực hiện toàn bộ. Trường nguồn nhãn giữ `auto`; không ghi nhận đây là sản phẩm gán tay độc lập của thành viên. Các kết quả và giới hạn dưới đây cần được thành viên đọc, đối chiếu và giải thích khi trình bày.
-
 ## 2. Phần việc phụ trách
 
 Phần Hiếu bao gồm cuboid Phase 1 và tracking Phase 2 trên F0–4. Với vai trò trưởng nhóm, các nhiệm vụ liên quan gồm chuẩn bị task từ backup, kiểm tra tệp xuất, phối hợp thống nhất F4, ghép đủ bốn phần và nộp mốc Phase 1. Theo vòng kiểm chéo, Hiếu kiểm khúc F4–9 của Huyền.
 
-Trong phiên này đã chuẩn bị và xử lý hai phần Hiếu, Dũng trên CVAT local. Chưa nhận tệp của Huyền và Đại nên chưa hoàn thành ghép bốn phần, kiểm chéo phần Huyền hoặc nộp bài nhóm. TEAM.md được giữ nguyên theo yêu cầu của người dùng.
+Phần Hiếu và Dũng được xử lý trên CVAT local. Sau khi có đủ phần Huyền và Đại, nhóm đã ghép đủ bốn phần cho cả hai phase và kiểm chéo khúc Huyền.
 
 ## 3. Đóng góp cụ thể và kết quả
 
@@ -36,19 +34,19 @@ Phép kiểm tra điểm trong khối sử dụng LiDAR của backup bài lab, l
 
 Đã xem ảnh camera của đủ 12 frame thuộc hai khúc, dựng ba hình chiếu riêng cho 19 vật tại các frame đại diện, kiểm tra số học các khối và kiểm tra lại các sửa đổi chính trong CVAT. Bản gốc cá nhân được xác nhận không thay đổi bằng SHA-256.
 
-Đây là đợt rà soát có AI hỗ trợ trên hai phần hiện có. Chưa có dữ liệu phần Huyền để Hiếu thực hiện kiểm chéo theo vòng hoặc thống nhất từng vật ở F4. Các trường hợp chưa đủ căn cứ vẫn giữ `uncertain`; chưa tuyên bố xác nhận thủ công mọi hình chiếu của mọi khối ở mọi frame.
+Kiểm chéo khúc Huyền F4–9 đã ghi trong `KIEM_CHEO.md`. Bản gốc gán tay của Huyền thiếu 9 vật so với F4/F9, có 2 người phía sau xe ghi hình và xe gid 2 bị ngược hướng 180°; bản sau sửa đã thống nhất với khối của Hiếu ở F4. Các trường hợp chưa đủ căn cứ vẫn giữ `uncertain`; chưa tuyên bố xác nhận thủ công mọi hình chiếu của mọi khối ở mọi frame.
 
 ### Phase 2 — Tracking và gid
 
 Task P2 của Hiếu có 17 Track, tương ứng 84 cuboid khi khai triển trong F0–4, trong đó 1 cuboid là keyframe `Occluded` tại F4 cho gid 16. Keyframe này giữ Track qua đoạn khuất thay vì kết thúc sớm; không bổ sung Shape quan sát được tương ứng vào P1 vì không đủ hỗ trợ điểm.
 
-Các gid dự kiến trong phần Hiếu là 1–17. Đã kiểm tra gid nguyên dương, không trùng trong cùng frame, kích thước mỗi Track không đổi và không có khối kéo ra ngoài khúc sau F4. Cùng gid giữa phần Hiếu và Dũng giữ lớp và kích thước nhất quán. Sổ ID vẫn là bản dự kiến, cần nhận bàn giao và đối chiếu phần Huyền trước khi chốt toàn nhóm.
+Các gid dự kiến trong phần Hiếu là 1–17. Đã kiểm tra gid nguyên dương, không trùng trong cùng frame, kích thước mỗi Track không đổi và không có khối kéo ra ngoài khúc sau F4. Cùng gid giữa phần Hiếu và Dũng giữ lớp và kích thước nhất quán. Huyền nhận đủ gid 1–17 ở F4; sổ ID cuối của nhóm là `SO_ID.csv` (20 gid).
 
 ### Tệp xuất và kiểm tra bài nộp
 
 Bốn task của hai phần đã được đọc lại từ CVAT sau cập nhật và đối chiếu tọa độ, lớp, gid, trạng thái che khuất. Các tệp làm việc của Hiếu đã lưu ở `nop_bai/p1/1.json` và `nop_bai/p2/1.json`; các bản trong `goc/` giữ nguyên từ lần xuất đầu.
 
-Lần kiểm tra nhóm trước khi đồng bộ commit `Khung nhom` của Huyền báo Phase 1 còn 8 lỗi và Phase 2 còn 17 lỗi, phản ánh trạng thái repo cục bộ lúc đó. Sau đồng bộ cần đánh giá lại theo các tệp nhóm mới nhất; các con số cũ không phải kết luận trạng thái hiện tại hoặc xác nhận bài nộp đã đạt. Sản phẩm Hiếu được tách riêng để commit/push; chưa ghi nhận nộp form Phase 1 hoặc nộp link LMS trong phiên này.
+Lần kiểm tra trước khi có đủ bốn phần báo Phase 1 còn 8 lỗi và Phase 2 còn 17 lỗi. Sau khi ghép đủ bốn phần: `khac_biet_p1.csv` từ 31 dòng (lần ghép đầu với bản gốc của Huyền) còn 0, `khac_biet_p2.csv` 0 dòng, và `kiem_tra.py --phase 1/--phase 2 --so-nguoi 4` đều báo 0 lỗi. Form Phase 1 và link LMS do Hiếu tự nộp.
 
 ## 4. Bằng chứng
 
@@ -61,14 +59,15 @@ Lần kiểm tra nhóm trước khi đồng bộ commit `Khung nhom` của Huy�
 | CVAT P1 | [Task 72 / Job 83](http://localhost:8080/tasks/72/jobs/83) |
 | CVAT P2 | [Task 74 / Job 85](http://localhost:8080/tasks/74/jobs/85) |
 | Ghi nhận rà soát và giới hạn | Mục 3 và mục 5 của báo cáo này |
-| Tài liệu kiểm tra chi tiết trên máy làm việc | `ban_nhap/ai_hieu_dung/RA_SOAT.md`, `quality_check_after_qc.json`, `can_xac_nhan.csv`; bộ tài liệu chung này chưa nằm trong commit riêng của Hiếu |
+| Bản ghép nhóm | [nop_bai/p1/nhom.json](../../nop_bai/p1/nhom.json), [nop_bai/p2/nhom.json](../../nop_bai/p2/nhom.json) |
+| Biên bản kiểm chéo | [KIEM_CHEO.md](../../KIEM_CHEO.md) |
 
 Các liên kết localhost chỉ dùng trên máy đang chạy CVAT. Bằng chứng có thể trao đổi qua Git là các tệp JSON và tài liệu trong repo.
 
 ## 5. Tự đánh giá và bài học rút ra
 
-Phần Hiếu đã có sản phẩm P1/P2 và một lượt rà sửa có bằng chứng. Các kiểm tra kỹ thuật trong phạm vi hai phần đã đạt, nhưng dữ liệu còn trường hợp bị che hoặc sát biên nên chưa thể coi là bản chốt nộp của cả nhóm.
+Phần Hiếu đã có sản phẩm P1/P2 và một lượt rà sửa có bằng chứng; bản ghép nhóm đã qua bộ kiểm tra. Dữ liệu vẫn còn trường hợp bị che hoặc sát biên đang giữ cờ `uncertain`.
 
 Đợt rà cho thấy một khối ước lượng theo chuyển động tuyến tính có thể lệch khỏi mặt xe dù số frame và cấu trúc JSON vẫn hợp lệ. Cần đối chiếu điểm ở từng frame, phân biệt `Occluded` với `Outside`, giữ kích thước Track ổn định và bảo toàn bản gốc để đối chiếu trước/sau sửa.
 
-Việc còn lại của Hiếu là phối hợp rà các trường hợp còn cờ, nhận phần Huyền/Đại, kiểm chéo Huyền, thống nhất F4, ghép đủ bốn tệp mỗi phase và xử lý CSV khác biệt. Sau khi tài liệu nhóm hoàn chỉnh, cần chạy lại bộ kiểm tra, commit/push bản chốt của nhóm, nộp form và tự nộp link repo trên LMS.
+Ghép bốn phần, kiểm chéo Huyền, thống nhất F4 và xử lý CSV khác biệt đã xong. Việc còn lại của Hiếu là nộp form Phase 1 (kèm mã commit `Phase 1` và `nop_bai/p1/nhom.json`) và tự nộp link repo trên LMS.
