@@ -1,1 +1,21 @@
 gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
+1,Car,xe con do sat le trai gan xe ghi hinh,0,11,1
+2,Car,Mercedes A-class den do ben trai,0,22,1
+3,Car,Mercedes SLK den do ben trai sau xe van,0,24,1
+4,Van,xe buyt trang do chay phia truoc cung chieu,0,24,1
+5,Cyclist,nguoi di xe dap nguoc chieu giua duong,0,13,1
+6,Pedestrian,nhom 5 nguoi via he phai gan - nguoi ngoai cung sat duong,0,13,1
+7,Pedestrian,nhom 5 nguoi via he phai gan - nguoi thu hai,0,11,1
+8,Pedestrian,nhom 5 nguoi via he phai gan - nguoi thu ba,0,9,1
+9,Pedestrian,nhom 5 nguoi via he phai gan - nguoi thu tu,0,8,1
+10,Pedestrian,nhom 5 nguoi via he phai gan - nguoi trong cung,0,5,1
+11,Pedestrian,nhom 3 nguoi di nguoc chieu via he phai - nguoi sat duong,0,24,1
+12,Pedestrian,nhom 3 nguoi di nguoc chieu via he phai - nguoi giua,0,24,1
+13,Pedestrian,nhom 3 nguoi di nguoc chieu via he phai - nguoi trong,0,24,1
+14,Pedestrian,nguoi dung sau xe gid 2 tren via he trai - nguoi sat xe,0,20,1
+15,Pedestrian,nguoi dung sau xe gid 2 tren via he trai - nguoi trong,0,20,1
+16,Pedestrian,nguoi via he phai xa bi che phan lon,0,17,1
+17,Van,xe van xanh ngoc chay nguoc chieu ben trai,1,22,1
+18,Pedestrian,nguoi di bo xa phia truoc via he phai - nguoi ngoai,14,24,3
+19,Pedestrian,nguoi di bo xa phia truoc via he phai - nguoi trong,15,24,3
+20,Car,hatchback den do ben trai phia sau xe SLK,18,24,4
